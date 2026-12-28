@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light" />
-    <meta name="description" content="Fragmentos de Sofia — storytelling, filosofia, arte, literatura, cultura, moda e política. Todos os links da Sofia em um só lugar: o livro Despertando O Potencial Brasileiro, Substack, Instagram, TikTok, YouTube, X, Twitch, Pinterest, LinkedIn, Amazon e Shopee." />
+    <meta name="description" content="Fragmentos de Sofia — storytelling, filosofia, arte, literatura, cultura, moda e política. Todos os links da Sofia em um só lugar: o livro Despertando O Potencial Brasileiro, Substack, Instagram, TikTok, YouTube, X, Twitch, Pinterest, LinkedIn, Amazon, Shopee, O Analógico de Volta e templates para Blogger." />
     <link rel="icon" href="data:," />
     <title>Links da Sofia</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -355,6 +355,42 @@
       .links .inatie-card { margin-top: 0; }
       .inatie-card .link-title { font-size: 1.18rem; }
       .inatie-card .link-sub { white-space: normal; color: var(--ink-soft); }
+      /* ---------- O Analógico de Volta ----------
+         Cartão em destaque, no mesmo tamanho do da Inatiê, com degradé
+         pastel lilás–creme–amarelo para se distinguir das outras lojas */
+      .analogico-card {
+        background: linear-gradient(120deg, var(--pastel-lilac) 0%, var(--surface) 52%, var(--pastel-yellow) 100%);
+      }
+      .analogico-card .link-sub { white-space: normal; }
+      /* ---------- Templates para Blogger ----------
+         Cada template com dois botões lado a lado: demonstração e compra */
+      .templates { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+      .template-card {
+        min-width: 0;
+        padding: 16px;
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        box-shadow: var(--card-shadow);
+      }
+      .template-head { display: flex; align-items: center; gap: 14px; min-width: 0; }
+      .template-card:nth-child(1) .medal { background: var(--pastel-pink); }
+      .template-card:nth-child(2) .medal { background: var(--pastel-yellow); }
+      .template-card:nth-child(3) .medal { background: var(--pastel-green); }
+      .template-name {
+        font-family: "Cormorant Garamond", Georgia, serif;
+        font-size: 1.4rem; font-weight: 700; line-height: 1.15;
+        margin: 0; overflow-wrap: break-word;
+      }
+      .template-kind {
+        margin: 1px 0 0;
+        font-size: .85rem; color: var(--ink-faint); letter-spacing: .03em;
+      }
+      .template-actions {
+        display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px; margin-top: 14px;
+      }
+      .template-actions .btn { min-height: 48px; padding: 10px 12px; font-size: .95rem; }
       /* ---------- Arquivo ---------- */
       .archive { margin-top: 40px; }
       .archive .section-head h2 { font-size: 1.25rem; color: var(--ink-soft); }
@@ -559,7 +595,76 @@
             </span>
             <span class="arrow" aria-hidden="true">→</span>
           </a>
+
+          <a class="inatie-card analogico-card" href="https://o-analogico-de-volta.netlify.app/" target="_blank" rel="noopener" aria-label="O Analógico de Volta — garimpo da Sofia">
+            <span class="medal" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="8.2" cy="11" r="1.9"/><circle cx="15.8" cy="11" r="1.9"/><path d="M10.1 11h3.8M6.5 18l1.6-2.6h7.8L17.5 18"/></svg>
+            </span>
+            <span class="link-text">
+              <span class="inatie-kicker">Garimpo da Sofia</span>
+              <span class="link-title">O Analógico de Volta</span>
+              <span class="link-sub">Meu garimpo de tesouros analógicos e retrô, reunidos num só lugar</span>
+            </span>
+            <span class="arrow" aria-hidden="true">→</span>
+          </a>
         </nav>
+      </section>
+
+      <!-- Templates à venda -->
+      <section class="section" aria-labelledby="sec-templates">
+        <div class="section-head">
+          <h2 id="sec-templates">Templates para Blogger</h2>
+          <p>demonstração e compra</p>
+        </div>
+        <div class="templates">
+          <article class="template-card">
+            <div class="template-head">
+              <span class="medal" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5h12.5v17H6z"/><path d="M9 3.5v17"/><path d="M14.6 14.6c-1.8-1.5-2.7-2.5-2.7-3.6 0-.9.7-1.5 1.4-1.5.6 0 1 .3 1.3.8.3-.5.7-.8 1.3-.8.7 0 1.4.6 1.4 1.5 0 1.1-.9 2.1-2.7 3.6Z"/></svg>
+              </span>
+              <div>
+                <h3 class="template-name">Diário Vintage 2000</h3>
+                <p class="template-kind">Template para Blogger</p>
+              </div>
+            </div>
+            <div class="template-actions">
+              <a class="btn btn-ghost" href="https://diariovintage2000demo.blogspot.com/" target="_blank" rel="noopener" aria-label="Ver a demonstração do template Diário Vintage 2000">Demonstração</a>
+              <a class="btn btn-primary" href="https://pay.kiwify.com.br/i5ohqZ3" target="_blank" rel="noopener" aria-label="Comprar o template Diário Vintage 2000">Comprar</a>
+            </div>
+          </article>
+
+          <article class="template-card">
+            <div class="template-head">
+              <span class="medal" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="14" r="6.5"/><path d="M4.6 11.2c3.4 1.8 7.4 1.8 10.8 0M4.9 16.8c3.2-1.7 7-1.7 10.2 0M7.2 8.4c-.6 3.8.6 7.7 3.3 10.6M12.8 8.4c.6 3.8-.6 7.7-3.3 10.6"/><path d="M15.4 9.2 20.5 3.8M18.6 3.6c.9-.6 2-.2 2.2.7.2.8-.4 1.6-1.3 1.7"/></svg>
+              </span>
+              <div>
+                <h3 class="template-name">Crochê da Vovó</h3>
+                <p class="template-kind">Template para Blogger</p>
+              </div>
+            </div>
+            <div class="template-actions">
+              <a class="btn btn-ghost" href="https://crochedavovodemo.blogspot.com/" target="_blank" rel="noopener" aria-label="Ver a demonstração do template Crochê da Vovó">Demonstração</a>
+              <a class="btn btn-primary" href="https://pay.kiwify.com.br/jG062mU" target="_blank" rel="noopener" aria-label="Comprar o template Crochê da Vovó">Comprar</a>
+            </div>
+          </article>
+
+          <article class="template-card">
+            <div class="template-head">
+              <span class="medal" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10.5h12.5V15a5 5 0 0 1-5 5h-2.5a5 5 0 0 1-5-5v-4.5Z"/><path d="M17.5 11.5h1.2a2.8 2.8 0 0 1 0 5.6h-1.4"/><path d="M8.6 7.2c-.8-1 .8-1.8 0-3M12.4 7.2c-.8-1 .8-1.8 0-3"/></svg>
+              </span>
+              <div>
+                <h3 class="template-name">Japandi Matcha Latte</h3>
+                <p class="template-kind">Template para Blogger</p>
+              </div>
+            </div>
+            <div class="template-actions">
+              <a class="btn btn-ghost" href="https://japandimatchalattedemo.blogspot.com/" target="_blank" rel="noopener" aria-label="Ver a demonstração do template Japandi Matcha Latte">Demonstração</a>
+              <a class="btn btn-primary" href="https://pay.kiwify.com.br/OdsR0Uq" target="_blank" rel="noopener" aria-label="Comprar o template Japandi Matcha Latte">Comprar</a>
+            </div>
+          </article>
+        </div>
       </section>
 
       <!-- Contacto -->
